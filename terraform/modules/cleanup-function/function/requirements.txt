@@ -1,0 +1,10 @@
+# VPN Cleanup Cloud Function Dependencies
+# Python 3.11+
+
+# GCP SDKs
+google-cloud-firestore==2.14.0
+google-cloud-compute==1.15.0
+google-cloud-secret-manager==2.17.0
+
+# Required for Cloud Functions
+functions-framework==3.5.0
