@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files (secrets should be in Secret Manager)
+.env
+.env.local
+.env.*.local
+
+# GCP credentials (use Cloud Run service account instead)
+sa-key.json
+*-key.json
+credentials.json
+
+# Development tools
+requirements-dev.txt
+verify_gcp.py
+validate_wireguard_config.py
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# OS
+.DS_Store
+Thumbs.db

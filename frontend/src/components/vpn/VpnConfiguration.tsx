@@ -6,7 +6,7 @@
 import { useState } from 'react';
 import { QRCodeSVG } from 'qrcode.react';
 import type { ProvisionResponse } from '../../types/api';
-import { downloadTextFile, copyToClipboard, formatTimeRemaining } from '../../utils/helpers';
+import { downloadTextFile, copyToClipboard } from '../../utils/helpers';
 
 interface VpnConfigurationProps {
   vpnData: ProvisionResponse;
@@ -133,7 +133,7 @@ export default function VpnConfiguration({ vpnData, onNewConnection, clientPriva
           <li><strong>Mobile:</strong> Scan the QR code above with the WireGuard app</li>
           <li><strong>Desktop:</strong> Download the config file and import it into WireGuard</li>
           <li>Activate the tunnel to connect to your VPN</li>
-          <li>Your VPN will automatically expire in {vpnData.time_remaining_hours} hours</li>
+          <li>Your VPN will automatically expire in 24 hours</li>
         </ol>
       </div>
 

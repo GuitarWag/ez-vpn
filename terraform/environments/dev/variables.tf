@@ -1,28 +1,31 @@
 # Development Environment Variables
+#
+# IMPORTANT: Update these values for your own GCP project
+# These are example values from the original deployment
 
 variable "project_id" {
-  description = "GCP project ID"
+  description = "GCP project ID - Change this to your project ID"
   type        = string
-  default     = "wagnersilva-eu"
+  default     = "your-project-id"  # Example: "wagnersilva-eu"
 }
 
 variable "default_region" {
-  description = "Default GCP region"
+  description = "Default GCP region for resources"
   type        = string
-  default     = "southamerica-east1"
+  default     = "us-central1"  # Example: "southamerica-east1"
 }
 
 variable "project_prefix" {
   description = "Prefix for resource names (must match backend config)"
   type        = string
-  default     = "wagnersilva-eu"
+  default     = "ez-vpn"  # Example: "wagnersilva-eu"
 }
 
 # Load Balancer Configuration
 variable "load_balancer_domain" {
-  description = "Domain name for the load balancer"
+  description = "Domain name for the load balancer - Change this to your domain"
   type        = string
-  default     = "vpn.wagnersilva.eu"
+  default     = "vpn.example.com"  # Example: "vpn.wagnersilva.eu"
 }
 
 variable "load_balancer_region" {

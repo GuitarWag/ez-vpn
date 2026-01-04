@@ -37,3 +37,17 @@ module "load_balancer" {
   region         = var.load_balancer_region
   zone           = var.load_balancer_zone
 }
+
+# Deploy cleanup Cloud Function
+# Runs hourly to delete expired VPN instances
+module "cleanup_function" {
+  source = "../../modules/cleanup-function"
+
+  project_id           = var.project_id
+  project_prefix       = var.project_prefix
+  region               = var.default_region
+  environment          = "production"
+  firestore_database   = "wagnersilva-eu"
+  firestore_collection = "vpn_instances"
+  cleanup_schedule     = "0 * * * *" # Every hour
+}

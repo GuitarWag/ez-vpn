@@ -56,6 +56,8 @@ docker-compose.override.yml
 .terraform/
 *.tfvars
 !terraform.tfvars.example
+tfplan
+*.tfplan
 override.tf
 override.tf.json
 *_override.tf

@@ -29,6 +29,7 @@ logger = logging.getLogger(__name__)
 
 # Environment variables
 PROJECT_ID = os.environ.get('GCP_PROJECT_ID')
+FIRESTORE_DATABASE = os.environ.get('FIRESTORE_DATABASE', '(default)')
 FIRESTORE_COLLECTION = os.environ.get('FIRESTORE_COLLECTION', 'vpn_instances')
 
 # Initialize clients (reused across function invocations)
@@ -41,7 +42,7 @@ def get_firestore_client():
     """Get or create Firestore client"""
     global firestore_client
     if firestore_client is None:
-        firestore_client = firestore.Client(project=PROJECT_ID)
+        firestore_client = firestore.Client(project=PROJECT_ID, database=FIRESTORE_DATABASE)
     return firestore_client
 
 

@@ -80,16 +80,29 @@ def get_settings() -> Settings:
 
 # Region Mapping - Country to GCP Region
 REGION_MAPPING = {
+    # Americas
     "Brazil": {
         "region": "southamerica-east1",
         "zone": "southamerica-east1-a",
         "city": "São Paulo",
         "country_code": "BR",
     },
+    "Chile": {
+        "region": "southamerica-west1",
+        "zone": "southamerica-west1-a",
+        "city": "Santiago",
+        "country_code": "CL",
+    },
     "USA (East)": {
         "region": "us-east1",
         "zone": "us-east1-b",
         "city": "South Carolina",
+        "country_code": "US",
+    },
+    "USA (Central)": {
+        "region": "us-central1",
+        "zone": "us-central1-a",
+        "city": "Iowa",
         "country_code": "US",
     },
     "USA (West)": {
@@ -104,11 +117,24 @@ REGION_MAPPING = {
         "city": "Montreal",
         "country_code": "CA",
     },
+    # Europe
     "UK": {
         "region": "europe-west2",
         "zone": "europe-west2-a",
         "city": "London",
         "country_code": "GB",
+    },
+    "Belgium": {
+        "region": "europe-west1",
+        "zone": "europe-west1-b",
+        "city": "Brussels",
+        "country_code": "BE",
+    },
+    "Netherlands": {
+        "region": "europe-west4",
+        "zone": "europe-west4-a",
+        "city": "Amsterdam",
+        "country_code": "NL",
     },
     "Germany": {
         "region": "europe-west3",
@@ -116,12 +142,43 @@ REGION_MAPPING = {
         "city": "Frankfurt",
         "country_code": "DE",
     },
+    "Switzerland": {
+        "region": "europe-west6",
+        "zone": "europe-west6-a",
+        "city": "Zürich",
+        "country_code": "CH",
+    },
+    "Finland": {
+        "region": "europe-north1",
+        "zone": "europe-north1-a",
+        "city": "Hamina",
+        "country_code": "FI",
+    },
+    "Poland": {
+        "region": "europe-central2",
+        "zone": "europe-central2-a",
+        "city": "Warsaw",
+        "country_code": "PL",
+    },
+    "Italy": {
+        "region": "europe-west8",
+        "zone": "europe-west8-a",
+        "city": "Milan",
+        "country_code": "IT",
+    },
+    "Spain": {
+        "region": "europe-southwest1",
+        "zone": "europe-southwest1-a",
+        "city": "Madrid",
+        "country_code": "ES",
+    },
     "France": {
         "region": "europe-west9",
         "zone": "europe-west9-a",
         "city": "Paris",
         "country_code": "FR",
     },
+    # Asia Pacific
     "India": {
         "region": "asia-south1",
         "zone": "asia-south1-a",
@@ -134,17 +191,61 @@ REGION_MAPPING = {
         "city": "Singapore",
         "country_code": "SG",
     },
+    "Indonesia": {
+        "region": "asia-southeast2",
+        "zone": "asia-southeast2-a",
+        "city": "Jakarta",
+        "country_code": "ID",
+    },
+    "Taiwan": {
+        "region": "asia-east1",
+        "zone": "asia-east1-a",
+        "city": "Taiwan",
+        "country_code": "TW",
+    },
+    "Hong Kong": {
+        "region": "asia-east2",
+        "zone": "asia-east2-a",
+        "city": "Hong Kong",
+        "country_code": "HK",
+    },
     "Japan": {
         "region": "asia-northeast1",
         "zone": "asia-northeast1-a",
         "city": "Tokyo",
         "country_code": "JP",
     },
+    "South Korea": {
+        "region": "asia-northeast3",
+        "zone": "asia-northeast3-a",
+        "city": "Seoul",
+        "country_code": "KR",
+    },
     "Australia": {
         "region": "australia-southeast1",
         "zone": "australia-southeast1-a",
         "city": "Sydney",
         "country_code": "AU",
+    },
+    # Middle East
+    "Israel": {
+        "region": "me-west1",
+        "zone": "me-west1-a",
+        "city": "Tel Aviv",
+        "country_code": "IL",
+    },
+    "Qatar": {
+        "region": "me-central1",
+        "zone": "me-central1-a",
+        "city": "Doha",
+        "country_code": "QA",
+    },
+    # Africa
+    "South Africa": {
+        "region": "africa-south1",
+        "zone": "africa-south1-a",
+        "city": "Johannesburg",
+        "country_code": "ZA",
     },
 }
 

@@ -25,6 +25,12 @@ variable "environment" {
   default     = "production"
 }
 
+variable "firestore_database" {
+  description = "Firestore database name"
+  type        = string
+  default     = "(default)"
+}
+
 variable "firestore_collection" {
   description = "Firestore collection name for VPN instances"
   type        = string

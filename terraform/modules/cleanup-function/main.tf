@@ -120,6 +120,7 @@ resource "google_cloudfunctions2_function" "cleanup" {
 
     environment_variables = {
       GCP_PROJECT_ID       = var.project_id
+      FIRESTORE_DATABASE   = var.firestore_database
       FIRESTORE_COLLECTION = var.firestore_collection
     }
   }

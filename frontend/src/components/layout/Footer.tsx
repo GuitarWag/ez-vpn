@@ -28,7 +28,7 @@ export default function Footer() {
               WireGuard®
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/GuitarWag/ez-vpn"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-600 hover:text-primary-600 transition-colors"
