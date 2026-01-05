@@ -1,6 +1,9 @@
 # Serena MCP
 .serena/
 
+# Internal Documentation
+PRD.md
+
 # Python
 __pycache__/
 *.py[cod]
